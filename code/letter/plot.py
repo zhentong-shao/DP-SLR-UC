@@ -38,7 +38,8 @@ def main():
     a.plot([r["T"] for r in m], [1e6 * r["milp"] for r in m], color=MIP, marker="D", label="MILP solver")
     a.plot(T, [1e6 * r["dp"] for r in time], color=DP, marker="o", label="DP")
     a.plot(T, [1e6 * r["dqn"] for r in time], color=RL, marker="s", label="DQN")
-    a.plot([24], [1e6 * time[0]["mlp"]], color=NN, marker="^", ls="none", label="MLP")
+    m = [r for r in time if "mlp" in r]
+    a.plot([r["T"] for r in m], [1e6 * r["mlp"] for r in m], color=NN, marker="^", label="MLP")
     a.set(xscale="log", yscale="log", xticks=T, xticklabels=T, xlabel="Number of periods $T$\n(a)", ylabel="Time per subproblem (µs)", ylim=(0.6, 1e6))
     a.minorticks_off()
     a.legend(frameon=False, loc="upper left", ncol=2, columnspacing=1.0, handlelength=1.8)

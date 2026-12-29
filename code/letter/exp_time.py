@@ -101,7 +101,7 @@ def main(horizons="24,48,96,144,192,288", case="case118"):
             for tail, par in (("", False), ("_par", True)):
                 s = UnitDQN(u, T, nets, parallel=par)
                 row["dqn" + tail] = best(lambda: s.solve(idx, b)) / len(idx)
-            if T == 24 and cost == "lin":
+            if T in (24, 96) and cost == "lin":
                 s = UnitMLP(u, T, pickle.loads((LOG / f"net_mlp_traj_{case}_{T}_{cost}_s0.pkl").read_bytes())["nets"])
                 row["mlp"] = best(lambda: s.solve(idx, b)) / len(idx)
             for n in (9, 1136, 20000):
