@@ -21,7 +21,7 @@ from exp_slr import solver
 
 LOG = Path(__file__).resolve().parent / "log"
 
-RUNS = [("case118", 24, "lin", ["DP", "mlp_traj_s0", "dqn_s0"]), ("case118", 96, "lin", ["DP", "dqn_s0"]), ("case118", 24, "quad", ["DP", "dqn_s0"]), ("case118", 96, "quad", ["DP", "dqn_s0"]),
+RUNS = [("case118", 24, "lin", ["DP", "mlp_traj_s0", "dqn_s0"]), ("case118", 96, "lin", ["DP", "mlp_traj_s0", "dqn_s0"]), ("case118", 24, "quad", ["DP", "dqn_s0"]), ("case118", 96, "quad", ["DP", "dqn_s0"]),
         ("case2383", 24, "lin", ["DP", "mlp_traj_s0", "dqn_s0"]), ("case2383", 96, "lin", ["DP", "dqn_s0"])]
 
 

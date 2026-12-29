@@ -10,6 +10,7 @@ while read -r args; do
 done <<'JOBS'
 mlp_iid case118 24 lin 0
 mlp_traj case118 24 lin 0
+mlp_traj case118 96 lin 0
 dqn case118 96 lin 0
 dqn case118 24 lin 0
 dqn case118 96 quad 0
