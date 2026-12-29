@@ -69,6 +69,12 @@ python exp_batch.py
 
 These steps overwrite the JSON files in `log/`. Computing times depend on the machine. To use another Python interpreter in the shell scripts, set `PYTHON`, for example `PYTHON=python3 ./queue.sh`.
 
+## Data
+
+The test systems are the IEEE 118-bus system (54 units) and the Polish 2383-bus system (327 units). Both networks are standard cases and are also distributed with MATPOWER:
+
+R. D. Zimmerman, C. E. Murillo-Sánchez, and R. J. Thomas, "MATPOWER: Steady-State Operations, Planning, and Analysis Tools for Power Systems Research and Education," *IEEE Trans. Power Syst.*, vol. 26, no. 1, pp. 12-19, Feb. 2011.
+
 ## License
 
 The code is released under the MIT License. See `LICENSE`.
