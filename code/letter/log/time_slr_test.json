@@ -1,0 +1,167 @@
+[
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "DP",
+  "load": 0,
+  "time": 0.22671974999866507,
+  "t_unit": 0.16379533098370302,
+  "n_sub": 8262,
+  "iters": 912
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "DP",
+  "load": 1,
+  "time": 0.2348282080001809,
+  "t_unit": 0.16417058795013872,
+  "n_sub": 7938,
+  "iters": 876
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "DP",
+  "load": 2,
+  "time": 0.19684604199937894,
+  "t_unit": 0.14535612198596937,
+  "n_sub": 6372,
+  "iters": 702
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "DP",
+  "load": 3,
+  "time": 0.24197141700096836,
+  "t_unit": 0.17020607300037227,
+  "n_sub": 7776,
+  "iters": 858
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "DP",
+  "load": 4,
+  "time": 0.270534334000331,
+  "t_unit": 0.1889191210429999,
+  "n_sub": 8910,
+  "iters": 984
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "mlp_traj_s0",
+  "load": 0,
+  "time": 0.09437445899857266,
+  "t_unit": 0.019136952023472986,
+  "n_sub": 10260,
+  "iters": 1134
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "mlp_traj_s0",
+  "load": 1,
+  "time": 0.08027149999907124,
+  "t_unit": 0.01655475696315989,
+  "n_sub": 8478,
+  "iters": 936
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "mlp_traj_s0",
+  "load": 2,
+  "time": 0.07096608400024706,
+  "t_unit": 0.013657822004461195,
+  "n_sub": 7830,
+  "iters": 864
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "mlp_traj_s0",
+  "load": 3,
+  "time": 0.06739854200168338,
+  "t_unit": 0.01390386304956337,
+  "n_sub": 7128,
+  "iters": 786
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "mlp_traj_s0",
+  "load": 4,
+  "time": 0.08355029099948297,
+  "t_unit": 0.016830348004077678,
+  "n_sub": 9126,
+  "iters": 1008
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "dqn_s0",
+  "load": 0,
+  "time": 0.9919475829992734,
+  "t_unit": 0.8798976249399857,
+  "n_sub": 11016,
+  "iters": 1218
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "dqn_s0",
+  "load": 1,
+  "time": 1.0096140000005107,
+  "t_unit": 0.8969872980269429,
+  "n_sub": 11178,
+  "iters": 1236
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "dqn_s0",
+  "load": 2,
+  "time": 0.8926820829983626,
+  "t_unit": 0.7897248829885939,
+  "n_sub": 9720,
+  "iters": 1074
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "dqn_s0",
+  "load": 3,
+  "time": 1.0468321249991277,
+  "t_unit": 0.9208381180051219,
+  "n_sub": 11394,
+  "iters": 1260
+ },
+ {
+  "case": "case118",
+  "T": 24,
+  "cost": "lin",
+  "method": "dqn_s0",
+  "load": 4,
+  "time": 1.1679422079996584,
+  "t_unit": 1.035078858038105,
+  "n_sub": 12690,
+  "iters": 1404
+ }
+]
