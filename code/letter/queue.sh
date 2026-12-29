@@ -2,8 +2,8 @@
 set -Eeuo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-py="$HOME/miniconda3/envs/py311/bin/python"
-trap 'echo "[失败] 行号 $LINENO"' ERR
+py="${PYTHON:-python}"
+trap 'echo "[failed] line $LINENO"' ERR
 while read -r args; do
   echo "[$(date +%T)] $args"
   "$py" train.py $args

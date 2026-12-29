@@ -2,9 +2,8 @@
 set -Eeuo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-py="$HOME/miniconda3/envs/py311/bin/python"
-trap 'echo "[失败] 行号 $LINENO"' ERR
-until grep -q 'ALL DONE' log/queue.log; do sleep 10; done
+py="${PYTHON:-python}"
+trap 'echo "[failed] line $LINENO"' ERR
 run() { echo "[$(date +%T)] $*"; "$py" "$@"; }
 run train.py mlp_avg case118 24 lin 0
 run train.py mlp_avg case2383 24 lin 0
